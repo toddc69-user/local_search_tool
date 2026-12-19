@@ -142,8 +142,7 @@ SearXNG" button in the window does the same on demand.
 ## Privacy notes
 
 - No API keys anywhere: nothing to store, leak or revoke. The old Brave-key
-  path was removed in v1.08; if you still have a leftover key file at
-  `~/.config/todds-search-tool/brave_key.txt` it is unused and can be deleted.
+  path was removed in v1.08
 - SearXNG binds to `127.0.0.1:8081` only - it is not reachable from your network.
 
 Better than before:
