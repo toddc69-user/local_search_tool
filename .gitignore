@@ -1,0 +1,21 @@
+# local runtime data - never publish
+__pycache__/
+*.pyc
+# upstream clone - installed by the installer on demand
+searxng/
+# contains a server secret_key; generated locally if missing
+searxng-setup/searxng_config/settings.yml
+searxng-setup/*.log
+searxng-setup/core-config/
+searxng-setup/redis_data/
+
+# legacy local-only files (docker era, hardcoded paths)
+searxng-setup/docker-compose.yml
+searxng-setup/.env
+searxng-setup/.env.example
+searxng-setup/start-searxng.sh
+searxng-setup/*.desktop
+
+# superseded versions and private notes - kept locally only
+todds_search_tool.v1.0[3-6].py
+*_unfinished*.md
