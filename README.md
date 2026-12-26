@@ -100,9 +100,7 @@ it leaves that one alone.
 The server keeps running after you close the app (that is what makes searches
 instant next time); it uses little memory while idle. To stop it:
 
-```sh
-pkill -f searx.webapp        # stops SearXNG; opening the app again starts it fresh
-```
+    pkill -f searx.webapp        # stops SearXNG; opening the app again starts it fresh
 
 To check whether it is up, open `http://localhost:8081` in a browser (you should
 see a plain "SearXNG" page) or look at the status line inside the app. The log
@@ -111,12 +109,10 @@ empty it any time, even while the server is running.
 
 ## Uninstall (complete list of everything this install created)
 
-```sh
-pkill -f searx.webapp 2>/dev/null   # stop the backend first
-rm -rf ~/search_tool                # your tool folder (wherever you put it)
-rm ~/.local/share/applications/todds-search-tool.desktop
-rm ~/Desktop/todds-search-tool.desktop
-```
+    pkill -f searx.webapp 2>/dev/null   # stop the backend first
+    rm -rf ~/search_tool                # your tool folder (wherever you put it)
+    rm ~/.local/share/applications/todds-search-tool.desktop
+    rm ~/Desktop/todds-search-tool.desktop
 
 That is all of it - nothing was ever written outside your home area, so there is
 nothing else to remove. Log out/in if the icons linger in menus (KDE: right-click
@@ -126,9 +122,7 @@ the icon first and choose "Untrust" if offered).
 
 Launch "TODDs Search Tool" from your app menu or desktop icon, or directly:
 
-```sh
-python3 todds_search_tool.v1.15.py
-```
+    python3 todds_search_tool.v1.16.py
 
 The window adopts your desktop's own color scheme at startup (on KDE Plasma it
 reads the active color-scheme file; otherwise an Adwaita/built-in palette
@@ -162,5 +156,5 @@ Net effect: strictly less identifying information leaves this machine than befor
 
 | File | Purpose |
 | --- | --- |
-| `todds_search_tool.v1.15.py` | the app (GUI + search logic), keyless; paths derive from its own location so it runs from anywhere under $HOME |
-| `install_todds_search_tool_v1.11.sh` | portable installer for any Linux distro: shows what it will install and asks before doing anything, checks/offers missing python bits, launchers, SearXNG with locked keyless engine set - no keys anywhere |
+| `todds_search_tool.v1.16.py` | the app (GUI + search logic), keyless; paths derive from its own location so it runs from anywhere under $HOME |
+| `install_todds_search_tool_v1.11.sh` | portable installer for any Linux distro: shows what it will install and asks before doing anything, checks/offers missing python bits, launchers, SearXNG with locked keyless engine set - no keys anywhere |   
